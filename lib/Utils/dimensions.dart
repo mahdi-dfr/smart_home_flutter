@@ -1,0 +1,24 @@
+class Dimensions {
+  static double fontSizeExtraSmall = 10;
+  static double fontSizeSmall = 12;
+  static double fontSizeDefault = 14;
+  static double fontSizeLarge = 20;
+  static double fontSizeExtraLarge = 22;
+  static double fontSizeOverLarge = 26;
+  static const double paddingSizeExtraSmall = 5.0;
+  static const double paddingSizeSmall = 10.0;
+  static const double paddingSizeDefault = 15.0;
+  static const double paddingSizeLarge = 20.0;
+  static const double paddingSizeExtraLarge = 25.0;
+  static const double radiusSmall = 5.0;
+  static const double radiusDefault = 10.0;
+  static const double radiusLarge = 15.0;
+  static const double radiusExtraLarge = 20.0;
+  static const double webMaxWidth = 1170;
+  static const double elevationAppBar = 2;
+  static const double iconSizeNormal = 32;
+  static const double defaultAppbarHeightSmall = 150;
+  static const double defaultAppbarHeightExtraSmall = 90;
+  static const double defaultAppbarHeightNormal = 170;
+  static const double defaultAppbarHeightLarge = 250;
+  static const double cardElevationNormal = 5;}

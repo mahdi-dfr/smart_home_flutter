@@ -1,0 +1,14 @@
+import 'package:flutter/material.dart';
+final GlobalKey one = GlobalKey();
+final GlobalKey two = GlobalKey();
+final GlobalKey three = GlobalKey();
+final GlobalKey four = GlobalKey();
+final GlobalKey five = GlobalKey();
+final GlobalKey six = GlobalKey();
+final GlobalKey seven = GlobalKey();
+final GlobalKey eight = GlobalKey();
+final GlobalKey nine = GlobalKey();
+final GlobalKey ten = GlobalKey();
+final GlobalKey eleven = GlobalKey();
+final GlobalKey twelve = GlobalKey();
+final GlobalKey thirteen = GlobalKey();

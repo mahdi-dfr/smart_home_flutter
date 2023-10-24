@@ -1,0 +1,31 @@
+class AppSMSCoding {
+  static const String beginSMSChar = '^';
+  static const String middleSMSChar = '#';
+  static const String endSMSChar = "&";
+  static const String onOff1RelayNoTime = 'A1';
+  static const String onOff1BoardRelay = 'A0';
+  static const String set3TimeRelay = 'A';
+  static const String set1TimeRelay = 'B';
+  static const String onOffMotionDetectors = 'B0';
+  static const String onOffMotionDetector = 'C';
+  static const String setDimmerOnOffPercent = 'D';
+  static const String getDimmersOnOffPercent = 'C0';
+  static const String sendScenario = 'D0';
+  static const String getScenarioStatus = 'D2';
+  static const String onOffScenario = 'D1';
+  static const String conditionSetter = 'E';
+  static const String conditionSetterOnOff = 'E1';
+  static const String sendSMSBoardSetting = 'F';
+  static const String changePassword = 'G';
+  static const String setContact = 'H';
+  static const String del1Contact = 'I';
+  static const String delAllContacts = 'J';
+  static const String readAllSensorsOf1SensorBoard = 'L';
+  static const String readAllConfigurationOfGsmBoard = 'M';
+  static const String readAllContactsOfGsmBoard = 'N';
+  static const String readDimmerBoard = 'O';
+  static const String readRelay1TimeBoard = 'P';
+  static const String setBoardTime = 'K';
+  static const String setActionToBoard = 'Q';
+  static const String totalSystemStatus = 'Z0';
+}
